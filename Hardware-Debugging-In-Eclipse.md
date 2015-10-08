@@ -1,0 +1,1 @@
+In order to use hardware debugging you will first need to install OpenOCD as described in the [README](https://github.com/Lauszus/LaunchPadFlightController#debug-application).

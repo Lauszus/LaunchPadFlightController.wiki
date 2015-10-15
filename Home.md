@@ -1,5 +1,13 @@
-In order to easily flash the target you can setup an External Tool Configuration to call Make:
+In order to Make the project you need to setup Eclipse like so:
 
-[[images/External_Tools_Configuration_Make_Flash_Main.png]]
+[[images/make/C_C++_Build_Builder_Settings.png]]
 
-[[images/External_Tools_Configuration_Make_Flash_Environment.png]]
+[[images/make/C_C++_Build_Behavior.png]]
+
+[[images/make/C_C++_Build_Environment.png]]
+
+[[images/make/C_C++_General_Paths_and_Symbols_Symbols.png]]
+
+[[images/make/C_C++_General_Paths_and_Symbols_Libraries.png]]
+
+[[images/make/C_C++_General_Paths_and_Symbols_Source_Location.png]]
